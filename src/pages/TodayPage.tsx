@@ -3,6 +3,8 @@ import { motion } from 'motion/react'
 import { Link } from 'react-router'
 import { BrandMark } from '../components/BrandMark'
 import { HandUnderline } from '../components/HandUnderline'
+import { HeroSparks } from '../components/HeroSparks'
+import { StreakBadge } from '../components/StreakBadge'
 
 const steps = [
   {
@@ -25,11 +27,14 @@ const steps = [
 export function TodayPage() {
   return (
     <div className="app-column page-padding">
-      <header className="flex items-center justify-between gap-3">
+      <header className="flex items-center justify-between gap-2">
         <BrandMark />
-        <Link to="/settings" aria-label="Settings" className="icon-button">
-          <Settings size={22} strokeWidth={2.1} aria-hidden="true" />
-        </Link>
+        <div className="flex flex-none items-center gap-1.5 min-[360px]:gap-2">
+          <StreakBadge days={0} />
+          <Link to="/settings" aria-label="Settings" className="icon-button">
+            <Settings size={22} strokeWidth={2.1} aria-hidden="true" />
+          </Link>
+        </div>
       </header>
 
       <motion.section
@@ -39,9 +44,9 @@ export function TodayPage() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
       >
-        <p className="eyebrow flex items-center gap-2.5">
+        <p className="inline-flex max-w-full items-center gap-2 rounded-full bg-orange-soft px-3.5 py-2 text-base font-semibold leading-none text-ink">
           <span className="size-2 flex-none rounded-full bg-orange" aria-hidden="true" />
-          A little English, every day
+          <span className="truncate">A little English, every day</span>
         </p>
 
         <h1
@@ -50,9 +55,10 @@ export function TodayPage() {
         >
           Speak English{' '}
           <br />
-          <span className="relative inline-block whitespace-nowrap">
+          <span className="relative inline-block whitespace-nowrap text-forest-edge">
             every day.
             <HandUnderline className="-bottom-[0.2em]" />
+            <HeroSparks className="-right-[0.86em] -top-[0.02em] h-[0.58em] w-[0.58em]" />
           </span>
         </h1>
 

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "w-001",
+    "word": "hungry",
+    "partOfSpeech": "adjective",
+    "meaning": "Feeling that you want to eat something.",
+    "examples": [
+      "Can we stop for lunch? I'm really hungry.",
+      "The children were hungry when they came home from school."
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "w-002",
+    "word": "kitchen",
+    "partOfSpeech": "noun",
+    "meaning": "The room where you cook food.",
+    "examples": [
+      "Our kitchen is small, but it is very bright.",
+      "Dad is making soup in the kitchen."
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "w-003",
+    "word": "tired",
+    "partOfSpeech": "adjective",
+    "meaning": "Feeling that you need to sleep or rest.",
+    "examples": [
+      "I'm too tired to cook tonight. Let's order some food.",
+      "The baby was tired, so she fell asleep quickly."
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "w-004",
+    "word": "market",
+    "partOfSpeech": "noun",
+    "meaning": "A place where people buy and sell things.",
+    "examples": [
+      "We buy fresh fruit at the market every Saturday.",
+      "The street market is busy on Sunday mornings."
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "w-005",
+    "word": "friendly",
+    "partOfSpeech": "adjective",
+    "meaning": "Kind and easy to talk to.",
+    "examples": [
+      "Our new neighbour is very friendly.",
+      "The staff at the hotel were friendly and helpful."
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "w-006",
+    "word": "weather",
+    "partOfSpeech": "noun",
+    "meaning": "The sun, rain, wind and heat outside.",
+    "examples": [
+      "The weather is warm and sunny today.",
+      "Bad weather made our bus late."
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "w-007",
+    "word": "receipt",
+    "partOfSpeech": "noun",
+    "meaning": "A small paper that shows you paid for something.",
+    "examples": [
+      "Keep the receipt in case you want to return the shoes.",
+      "The shop assistant put the receipt in my bag."
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "w-008",
+    "word": "borrow",
+    "partOfSpeech": "verb",
+    "meaning": "To take something for a short time and give it back later.",
+    "examples": [
+      "Can I borrow your pen for a minute?",
+      "I borrowed a book from the library last week."
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "w-009",
+    "word": "neighbour",
+    "partOfSpeech": "noun",
+    "meaning": "A person who lives near you or next door.",
+    "examples": [
+      "Our neighbour often helps us in the garden.",
+      "I say hello to my neighbour every morning."
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "w-010",
+    "word": "crowded",
+    "partOfSpeech": "adjective",
+    "meaning": "Full of people, so there is little space to move.",
+    "examples": [
+      "The bus was crowded, so we stood near the door.",
+      "The market is always crowded on Saturdays."
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "w-011",
+    "word": "remind",
+    "partOfSpeech": "verb",
+    "meaning": "To help someone remember to do something.",
+    "examples": [
+      "Please remind me to call my sister tonight.",
+      "I set an alarm to remind myself about the meeting."
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "w-012",
+    "word": "queue",
+    "partOfSpeech": "noun",
+    "meaning": "A line of people waiting for their turn.",
+    "examples": [
+      "There was a long queue outside the bank.",
+      "We waited in the queue for ten minutes."
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "w-013",
+    "word": "arrive",
+    "partOfSpeech": "verb",
+    "meaning": "To reach a place at the end of a trip.",
+    "examples": [
+      "What time does your train arrive in London?",
+      "We arrived at the hotel just before dark."
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "w-014",
+    "word": "polite",
+    "partOfSpeech": "adjective",
+    "meaning": "Behaving in a kind way that shows respect.",
+    "examples": [
+      "It is polite to say thank you when someone helps you.",
+      "The shop assistant was very polite and patient."
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "w-015",
+    "word": "commute",
+    "partOfSpeech": "verb",
+    "meaning": "To travel to and from work every day.",
+    "examples": [
+      "I commute to the office by train every day.",
+      "Nora commutes for an hour each way."
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "w-016",
+    "word": "deadline",
+    "partOfSpeech": "noun",
+    "meaning": "The latest time or day when work must be finished.",
+    "examples": [
+      "The deadline for the report is Friday at noon.",
+      "We worked late to meet the deadline."
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "w-017",
+    "word": "reliable",
+    "partOfSpeech": "adjective",
+    "meaning": "Able to be trusted to do what you expect.",
+    "examples": [
+      "Hana is reliable, so she always finishes her work on time.",
+      "We need a reliable bus service in this area."
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "w-018",
+    "word": "suggest",
+    "partOfSpeech": "verb",
+    "meaning": "To tell someone an idea for them to think about.",
+    "examples": [
+      "I suggest we leave at seven to avoid the traffic.",
+      "Can you suggest a good café near here?"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "w-019",
+    "word": "negotiate",
+    "partOfSpeech": "verb",
+    "meaning": "To talk with others to reach a fair agreement.",
+    "examples": [
+      "We need to negotiate a better price with the supplier.",
+      "She learned how to negotiate calmly during difficult talks."
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "w-020",
+    "word": "reassure",
+    "partOfSpeech": "verb",
+    "meaning": "To say kind things that help someone feel less worried.",
+    "examples": [
+      "The doctor reassured me that the pain would go away soon.",
+      "I tried to reassure my son before his first day at school."
+    ],
+    "level": "B2"
+  }
+]

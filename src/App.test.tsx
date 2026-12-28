@@ -23,6 +23,10 @@ describe('app shell and tab navigation', () => {
       }),
     ).toBeInTheDocument()
 
+    expect(
+      screen.getByRole('img', { name: 'Daily streak: 0 days' }),
+    ).toBeInTheDocument()
+
     const nav = screen.getByRole('navigation', { name: 'Main tabs' })
     expect(within(nav).getAllByRole('link')).toHaveLength(4)
 

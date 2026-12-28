@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc -b"
+    "typecheck": "tsc -b",
+    "check:content": "node scripts/check-content.mjs"
   },
   "engines": {
     "node": ">=22.12.0"

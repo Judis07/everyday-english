@@ -1,0 +1,327 @@
+[
+  {
+    "id": "p-001",
+    "set": "daily",
+    "text": "Good morning!",
+    "meaning": "A friendly way to say hello before noon.",
+    "whenToUse": "Use it when you meet someone in the morning.",
+    "example": {
+      "a": "Good morning! How are you today?",
+      "b": "Good morning! I'm fine, thank you."
+    },
+    "situation": "greetings",
+    "level": "A1"
+  },
+  {
+    "id": "p-002",
+    "set": "daily",
+    "text": "Nice to meet you.",
+    "meaning": "A friendly thing to say when you see someone for the first time.",
+    "whenToUse": "Use it after someone tells you their name.",
+    "example": {
+      "a": "I'm Daniel. Nice to meet you.",
+      "b": "Nice to meet you too, Daniel. I'm Mei."
+    },
+    "situation": "greetings",
+    "level": "A1"
+  },
+  {
+    "id": "p-003",
+    "set": "daily",
+    "text": "How are you?",
+    "meaning": "A friendly way to ask if someone feels well.",
+    "whenToUse": "Use it when you greet a friend or someone you know.",
+    "example": {
+      "a": "Hi, Sara. How are you?",
+      "b": "I'm well, thanks. And you?"
+    },
+    "situation": "greetings",
+    "level": "A1"
+  },
+  {
+    "id": "p-004",
+    "set": "daily",
+    "text": "I'm home!",
+    "meaning": "Words to say when you come back to your house.",
+    "whenToUse": "Use it when you walk in after work or school.",
+    "example": {
+      "a": "I'm home! Is anyone here?",
+      "b": "We're in the kitchen, Leo!"
+    },
+    "situation": "home",
+    "level": "A1"
+  },
+  {
+    "id": "p-005",
+    "set": "daily",
+    "text": "Can you take out the rubbish?",
+    "meaning": "Ask someone to put the garbage outside.",
+    "whenToUse": "Use it at home when the bin is full.",
+    "example": {
+      "a": "Can you take out the rubbish? The bin is full.",
+      "b": "Sure. I'll do it after dinner."
+    },
+    "situation": "home",
+    "level": "A2"
+  },
+  {
+    "id": "p-006",
+    "set": "daily",
+    "text": "I have a meeting at ten.",
+    "meaning": "You will join a planned talk with others at ten.",
+    "whenToUse": "Use it to tell people you are busy at ten.",
+    "example": {
+      "a": "I have a meeting at ten. Can we talk later?",
+      "b": "Of course. Let's meet at two."
+    },
+    "situation": "work",
+    "level": "A2"
+  },
+  {
+    "id": "p-007",
+    "set": "daily",
+    "text": "I'll send you the report by Friday.",
+    "meaning": "You promise to give someone your written work before Friday ends.",
+    "whenToUse": "Use it at work to set a clear time for a task.",
+    "example": {
+      "a": "I'll send you the report by Friday.",
+      "b": "Great, thank you. That gives me time to read it."
+    },
+    "situation": "work",
+    "level": "B1"
+  },
+  {
+    "id": "p-008",
+    "set": "daily",
+    "text": "Could we move the meeting to tomorrow?",
+    "meaning": "Ask if the planned talk can happen a day later.",
+    "whenToUse": "Use it when you cannot join a planned talk today.",
+    "example": {
+      "a": "Could we move the meeting to tomorrow? I'm busy this afternoon.",
+      "b": "Yes, tomorrow at ten works for me."
+    },
+    "situation": "work",
+    "level": "B1"
+  },
+  {
+    "id": "p-009",
+    "set": "daily",
+    "text": "How much is this?",
+    "meaning": "Ask the price of something.",
+    "whenToUse": "Use it in a shop when you see something you like.",
+    "example": {
+      "a": "Excuse me, how much is this?",
+      "b": "It's twelve pounds."
+    },
+    "situation": "shopping",
+    "level": "A1"
+  },
+  {
+    "id": "p-010",
+    "set": "daily",
+    "text": "Can I pay by card?",
+    "meaning": "Ask if you can use a bank card instead of cash.",
+    "whenToUse": "Use it at the checkout when you do not have cash.",
+    "example": {
+      "a": "Can I pay by card?",
+      "b": "Yes, of course. Just tap here."
+    },
+    "situation": "shopping",
+    "level": "A2"
+  },
+  {
+    "id": "p-011",
+    "set": "daily",
+    "text": "Do you have this in a larger size?",
+    "meaning": "Ask if the shop has a bigger one.",
+    "whenToUse": "Use it when clothes or shoes feel too small.",
+    "example": {
+      "a": "Do you have this in a larger size?",
+      "b": "Let me check. I'll look in the back."
+    },
+    "situation": "shopping",
+    "level": "A2"
+  },
+  {
+    "id": "p-012",
+    "set": "daily",
+    "text": "Where is the train station?",
+    "meaning": "Ask how to find the place where trains stop.",
+    "whenToUse": "Use it when you are lost in a new city.",
+    "example": {
+      "a": "Excuse me, where is the train station?",
+      "b": "Go straight and turn left at the bank."
+    },
+    "situation": "travel",
+    "level": "A1"
+  },
+  {
+    "id": "p-013",
+    "set": "daily",
+    "text": "How long does the journey take?",
+    "meaning": "Ask how much time you need to get there.",
+    "whenToUse": "Use it when you plan a trip or ask about transport.",
+    "example": {
+      "a": "How long does the journey take?",
+      "b": "About two hours by bus."
+    },
+    "situation": "travel",
+    "level": "A2"
+  },
+  {
+    "id": "p-014",
+    "set": "daily",
+    "text": "Could I have the menu, please?",
+    "meaning": "Ask a worker to bring the list of food and drinks.",
+    "whenToUse": "Use it when you sit down at a restaurant.",
+    "example": {
+      "a": "Could I have the menu, please?",
+      "b": "Of course. Here you are."
+    },
+    "situation": "food",
+    "level": "A1"
+  },
+  {
+    "id": "p-015",
+    "set": "daily",
+    "text": "I'd like a coffee, please.",
+    "meaning": "A polite way to ask for one hot drink made from beans.",
+    "whenToUse": "Use it in a café when you order a drink.",
+    "example": {
+      "a": "I'd like a coffee, please.",
+      "b": "Sure. Milk and sugar?"
+    },
+    "situation": "food",
+    "level": "A1"
+  },
+  {
+    "id": "p-016",
+    "set": "daily",
+    "text": "I'm allergic to nuts.",
+    "meaning": "Some foods are not safe for you to eat.",
+    "whenToUse": "Use it when you order food and some foods can make you ill.",
+    "example": {
+      "a": "I'm allergic to nuts. Does this cake have any?",
+      "b": "Yes, it has walnuts. I can show you another cake."
+    },
+    "situation": "food",
+    "level": "B1"
+  },
+  {
+    "id": "p-017",
+    "set": "daily",
+    "text": "Hello, this is Ana speaking.",
+    "meaning": "Words to say who you are on a phone call.",
+    "whenToUse": "Use it when you call someone and they answer.",
+    "example": {
+      "a": "Hello, this is Ana speaking. May I talk to Mr Lee?",
+      "b": "Speaking. How can I help you?"
+    },
+    "situation": "phone",
+    "level": "A2"
+  },
+  {
+    "id": "p-018",
+    "set": "daily",
+    "text": "Sorry, I think we have a bad connection.",
+    "meaning": "The phone line is not clear, so you cannot hear well.",
+    "whenToUse": "Use it when you cannot hear the other person well.",
+    "example": {
+      "a": "Sorry, I think we have a bad connection. Can you hear me now?",
+      "b": "Not very well. Let me call you back."
+    },
+    "situation": "phone",
+    "level": "B1"
+  },
+  {
+    "id": "p-019",
+    "set": "daily",
+    "text": "I have a sore throat.",
+    "meaning": "The inside of your neck hurts when you swallow.",
+    "whenToUse": "Use it when you tell a doctor or friend how you feel.",
+    "example": {
+      "a": "I have a sore throat and a small fever.",
+      "b": "You should drink warm water and rest."
+    },
+    "situation": "health",
+    "level": "A2"
+  },
+  {
+    "id": "p-020",
+    "set": "daily",
+    "text": "I'd like to make an appointment.",
+    "meaning": "Ask to book a time to see a doctor or other expert.",
+    "whenToUse": "Use it when you call a clinic to book a visit.",
+    "example": {
+      "a": "I'd like to make an appointment. Are you free on Thursday?",
+      "b": "We can see you on Thursday at four."
+    },
+    "situation": "health",
+    "level": "A2"
+  },
+  {
+    "id": "p-021",
+    "set": "daily",
+    "text": "Excuse me, could you help me, please?",
+    "meaning": "Polite words to ask someone for help.",
+    "whenToUse": "Use it when you need help from a person you do not know.",
+    "example": {
+      "a": "Excuse me, could you help me, please? I can't find my bag.",
+      "b": "Of course. What does it look like?"
+    },
+    "situation": "asking for help",
+    "level": "A1"
+  },
+  {
+    "id": "p-022",
+    "set": "daily",
+    "text": "Could you say that again, please?",
+    "meaning": "Ask someone to repeat what they just told you.",
+    "whenToUse": "Use it when you did not hear or understand someone.",
+    "example": {
+      "a": "Could you say that again, please? It's a little noisy here.",
+      "b": "Sure. The office closes at six."
+    },
+    "situation": "asking for help",
+    "level": "A2"
+  },
+  {
+    "id": "p-023",
+    "set": "daily",
+    "text": "Can you show me how to do this?",
+    "meaning": "Ask someone to teach you the right way to finish a task.",
+    "whenToUse": "Use it when you are not sure how to use something.",
+    "example": {
+      "a": "Can you show me how to do this?",
+      "b": "Of course. First, press this green button."
+    },
+    "situation": "asking for help",
+    "level": "A2"
+  },
+  {
+    "id": "p-024",
+    "set": "daily",
+    "text": "I'm really proud of you.",
+    "meaning": "You are very happy about something good another person did.",
+    "whenToUse": "Use it when someone you know does something well.",
+    "example": {
+      "a": "I passed my driving test!",
+      "b": "Well done! I'm really proud of you."
+    },
+    "situation": "feelings",
+    "level": "A2"
+  },
+  {
+    "id": "p-025",
+    "set": "daily",
+    "text": "I'm a little nervous.",
+    "meaning": "You feel worried or scared about something that will happen.",
+    "whenToUse": "Use it before a test, a talk or a new event.",
+    "example": {
+      "a": "I'm a little nervous about my English test.",
+      "b": "That's normal. You studied hard, so take a deep breath."
+    },
+    "situation": "feelings",
+    "level": "B1"
+  }
+]

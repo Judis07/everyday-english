@@ -6,16 +6,12 @@ export function BrandMark() {
     <Link
       to="/"
       aria-label="Everyday English, go to Today"
-      className="inline-flex min-h-11 items-center gap-2.5 rounded-2xl text-ink"
+      className="inline-flex min-h-11 min-w-0 items-center gap-2 rounded-2xl text-ink min-[360px]:gap-2.5"
     >
-      <span className="relative inline-flex size-10 flex-none items-center justify-center rounded-[13px] bg-forest text-white">
-        <MessageCircle size={21} strokeWidth={2.4} aria-hidden="true" />
-        <span
-          className="absolute -right-0.5 -top-0.5 size-3 rounded-full border-2 border-cream bg-orange"
-          aria-hidden="true"
-        />
+      <span className="inline-flex size-9 flex-none items-center justify-center rounded-[12px] bg-orange text-white min-[360px]:size-10 min-[360px]:rounded-[13px]">
+        <MessageCircle size={21} strokeWidth={2.5} aria-hidden="true" />
       </span>
-      <span className="font-display text-[19px] font-bold leading-none tracking-[-0.02em]">
+      <span className="whitespace-nowrap font-display text-[17px] font-bold leading-none tracking-[-0.03em] min-[360px]:text-[19px]">
         Everyday English
       </span>
     </Link>
